@@ -15,7 +15,7 @@ public class VulkanInstanceMixin {
     @Shadow
     private VkInstance vkInstance;
 
-    @Inject(method = "<init>", at = @At("RETURN"), require = 1)
+    @Inject(method = "<init>", at = @At("RETURN"))
     private void onInit(CallbackInfo info) {
         System.getProperties().put("vulkanerrorcreator_vkInstance", this.vkInstance);
     }

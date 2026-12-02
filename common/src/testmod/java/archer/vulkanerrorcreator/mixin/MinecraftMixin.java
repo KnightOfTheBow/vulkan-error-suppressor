@@ -12,7 +12,7 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(value = Minecraft.class, remap = false)
 public class MinecraftMixin {
-    @Inject(method = "runTick", at = @At("TAIL"), require = 1)
+    @Inject(method = "runTick", at = @At("TAIL"))
     private void runTick(boolean advanceGameTime, CallbackInfo info) {
         try (MemoryStack vulkanerrorcreator$stack = MemoryStack.stackPush()) {
             VkInstance vulkanerrorcreator$vkInstance = (VkInstance) System.getProperties().get("vulkanerrorcreator_vkInstance");
