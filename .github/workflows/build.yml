@@ -2,8 +2,17 @@ name: build
 
 on:
   push:
+    paths-ignore:
+      - '.gitattributes'
+      - '.gitignore'
+      - 'LICENSE*'
+      - '**.md'
   pull_request:
-  workflow_dispatch:
+    paths-ignore:
+      - '.gitattributes'
+      - '.gitignore'
+      - 'LICENSE*'
+      - '**.md'
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
