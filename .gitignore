@@ -1,9 +1,9 @@
 .gradle/
+.kotlin/
 build/
 out/
 !**/src/**/build/
 !**/src/**/out/
-.kotlin
 
 hs_err_*.log
 replay_*.log
