@@ -1,3 +1,5 @@
+@file:Suppress("UnstableApiUsage")
+
 import org.gradle.kotlin.dsl.named
 import org.spongepowered.gradle.vanilla.task.DecompileJarTask
 

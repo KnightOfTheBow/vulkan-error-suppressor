@@ -1,3 +1,5 @@
+@file:Suppress("UnstableApiUsage")
+
 import extension.*
 
 plugins {
